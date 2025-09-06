@@ -1,0 +1,20 @@
+{
+    "name": "mcp-process-monitor",
+    "version": "1.0.0",
+    "description": "MCP server for monitoring system processes",
+    "main": "dist/index.js",
+    "type": "module",
+    "scripts": {
+        "build": "tsc",
+        "start": "node dist/index.js",
+        "dev": "tsc && node dist/index.js"
+    },
+    "dependencies": {
+        "@modelcontextprotocol/sdk": "^0.6.0",
+        "systeminformation": "^5.21.0"
+    },
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "typescript": "^5.0.0"
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "servers": {
+        "process-monitor": {
+            "command": "node",
+            "args": ["C:\\Projects\\MCProcess\\dist\\index.js"],
+            "env": {}
+        }
+    }
+}
